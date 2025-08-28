@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Blog Layout</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- main css -->
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light blog-nav">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Web Development</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">UI/UX Design</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Frontend</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Backend</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">DevOps</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                    <button class="btn btn-outline-primary" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+</header>
+    
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="main-content">
+                        <!-- Blog Post 1 -->
+                        <article class="blog-post">
+                        <h2 class="blog-post-title">Understanding CSS Grid Layout</h2>
+                        <div class="post-meta">
+                            <i class="far fa-calendar"></i> May 15, 2023 | 
+                            <i class="far fa-user"></i> by <a href="#">Sarah Johnson</a> | 
+                            <i class="far fa-folder"></i> Category: <a href="#">Frontend Development</a>
+                        </div>
+                        <img src="data:image/png;base64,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" class="img-fluid rounded mb-4" alt="CSS Grid Layout">
+                        <p>CSS Grid Layout is a powerful tool that allows developers to create complex, responsive web layouts with ease. Unlike Flexbox which is one-dimensional, Grid allows for two-dimensional layouts—rows and columns.</p>
+                        <p>In this article, we'll explore the fundamentals of CSS Grid, including grid containers, grid items, and how to use the various properties to create sophisticated layouts.</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </article>
+                    
+                    <!-- Blog Post 2 -->
+                    <article class="blog-post">
+                        <h2 class="blog-post-title">The Future of Responsive Design</h2>
+                        <div class="post-meta">
+                            <i class="far fa-calendar"></i> May 10, 2023 | 
+                            <i class="far fa-user"></i> by <a href="#">Michael Chen</a> | 
+                            <i class="far fa-folder"></i> Category: <a href="#">UI/UX Design</a>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" class="img-fluid rounded mb-4" alt="Responsive Design">
+                        <p>Responsive design has evolved significantly since the concept was first introduced. With the proliferation of devices of all shapes and sizes, creating websites that work seamlessly across all platforms is more important than ever.</p>
+                        <p>New CSS features like container queries, aspect-ratio property, and new viewport units are changing how we approach responsive design. In this article, we'll explore these new technologies and how they're shaping the future of web design.</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </article>
+                    
+                    <!-- Blog Post 3 -->
+                    <article class="blog-post">
+                        <h2 class="blog-post-title">Introduction to Bootstrap 5</h2>
+                        <div class="post-meta">
+                            <i class="far fa-calendar"></i> May 5, 2023 | 
+                            <i class="far fa-user"></i> by <a href="#">Alex Rodriguez</a> | 
+                            <i class="far fa-folder"></i> Category: <a href="#">Web Development</a>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" class="img-fluid rounded mb-4" alt="Bootstrap 5">
+                        <p>Bootstrap 5 is the latest version of the world's most popular frontend component library. With this release, the framework has undergone significant changes, including the removal of jQuery dependency, new utilities, and improved customization options.</p>
+                        <p>In this tutorial, we'll walk through the new features and changes in Bootstrap 5, and how you can use them to build modern, responsive websites faster than ever before.</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </article>
+                    
+                    <nav aria-label="Blog pagination">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">Previous</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">Next</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="sidebar">
+                    <div class="mb-5">
+                        <h3 class="section-title">About</h3>
+                        <p>Tech Insights Blog is a resource for web developers and designers looking to stay updated with the latest technologies, trends, and best practices in the industry.</p>
+                    </div>
+                    
+                    <div class="mb-5">
+                        <h3 class="section-title">Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="#">Web Development <span class="badge bg-primary float-end">12</span></a></li>
+                            <li><a href="#">UI/UX Design <span class="badge bg-primary float-end">8</span></a></li>
+                            <li><a href="#">Frontend <span class="badge bg-primary float-end">15</span></a></li>
+                            <li><a href="#">Backend <span class="badge bg-primary float-end">9</span></a></li>
+                            <li><a href="#">DevOps <span class="badge bg-primary float-end">7</span></a></li>
+                            <li><a href="#">Cloud Computing <span class="badge bg-primary float-end">5</span></a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-5">
+                        <h3 class="section-title">Recent Posts</h3>
+                        <div class="card mb-3">
+                            <div class="row g-0">
+                                <div class="col-4">
+                                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" class="img-fluid rounded-start h-100" alt="Recent post" style="object-fit: cover;">
+                                </div>
+                                <div class="col-8">
+                                    <div class="card-body py-2">
+                                        <h6 class="card-title">Getting Started with React Hooks</h6>
+                                        <p class="card-text"><small class="text-muted">May 12, 2023</small></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card mb-3">
+                            <div class="row g-0">
+                                <div class="col-4">
+                                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" class="img-fluid rounded-start h-100" alt="Recent post" style="object-fit: cover;">
+                                </div>
+                                <div class="col-8">
+                                    <div class="card-body py-2">
+                                        <h6 class="card-title">Node.js Performance Optimization</h6>
+                                        <p class="card-text"><small class="text-muted">May 8, 2023</small></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card mb-3">
+                            <div class="row g-0">
+                                <div class="col-4">
+                                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" class="img-fluid rounded-start h-100" alt="Recent post" style="object-fit: cover;">
+                                </div>
+                                <div class="col-8">
+                                    <div class="card-body py-2">
+                                        <h6 class="card-title">Introduction to Web Accessibility</h6>
+                                        <p class="card-text"><small class="text-muted">May 3, 2023</small></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-5">
+                        <h3 class="section-title">Tags</h3>
+                        <div class="d-flex flex-wrap">
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">JavaScript</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">CSS</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">HTML</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">React</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">Vue</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">Angular</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">Node.js</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">Python</a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary m-1">UI Design</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    </main>
+    <footer class="blog-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Tech Insights</h5>
+                    <p>Providing the latest news, tutorials, and resources for web developers and designers since 2018.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">Home</a></li>
+                        <li><a href="#" class="text-white">Categories</a></li>
+                        <li><a href="#" class="text-white">About Us</a></li>
+                        <li><a href="#" class="text-white">Contact</a></li>
+                        <li><a href="#" class="text-white">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Subscribe</h5>
+                    <p>Stay updated with our latest posts</p>
+                    <form>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button class="btn btn-primary" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2023 Tech Insights Blog. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-github fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
